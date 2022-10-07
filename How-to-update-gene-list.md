@@ -1,3 +1,4 @@
+*To edit or update it is required to be a member of this project (questions contact petroskilp@gmail.com)
 ## Data structure
 
 The column structure required by the file are:
