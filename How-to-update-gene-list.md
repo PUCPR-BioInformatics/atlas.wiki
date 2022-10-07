@@ -27,7 +27,7 @@ The column structure required by the file are:
 6. Rename the downloaded file to "`Atlas.csv`"
 7. Open the repository on atlas github [https://github.com/PUCPR-BioInformatics/atlas](https://github.com/PUCPR-BioInformatics/atlas)
 8. open the `_data` folder
-9. Click on the button `Add file > Upload files` and choose the file "`Atlas.csv`" previously downloaded on step 5
+9. Click on the button `Add file > Upload files` and choose the file "`Atlas.csv`" previously downloaded on step 5 and 6
 ![print-screen from github add new file](https://github.com/PUCPR-BioInformatics/atlas/blob/main/img/posts/tutorial_add_file.png?raw=true)
 10. Add a "Commit" message like "Update gene list"
 11. Click on button `Commit changes`
